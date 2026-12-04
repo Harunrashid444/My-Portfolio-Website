@@ -11,7 +11,7 @@ const projects = [
       'AI real estate investment analytics platform built under a Texas university professor. A FastAPI + PostgreSQL/PostGIS backend serves 487,000+ property parcels from TCAD, Zillow ZHVI, permits, and auction records through 40+ REST endpoints, with weekly alerts across 146 ZIP zones and a MapLibre-powered Next.js map.',
     tags: ['FastAPI', 'PostGIS', 'Next.js', 'MapLibre GL'],
     image: '/projects/terrascope.png',
-    href: 'https://github.com/Harunrashid444/Terrascope',
+    href: 'https://terrascope-lyart.vercel.app/',
   },
   {
     title: 'AI Nutrition',
