@@ -81,7 +81,7 @@ export function Certifications() {
       id="certifications"
       className="mx-auto max-w-6xl scroll-mt-28 sm:scroll-mt-20 px-6 py-24"
     >
-      <SectionHeading index="03" title="Certifications" id="certifications-title" />
+      <SectionHeading index="05" title="Certifications" id="certifications-title" />
 
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {certifications.map((cert, i) => (
