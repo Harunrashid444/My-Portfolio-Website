@@ -18,7 +18,7 @@ export function Skills() {
       id="skills"
       className="mx-auto max-w-6xl scroll-mt-28 sm:scroll-mt-20 px-6 py-24"
     >
-      <SectionHeading index="02" title="Skills" id="skills-title" />
+      <SectionHeading index="05" title="Skills" id="skills-title" />
 
       <dl className="divide-y divide-border border-y border-border">
         {skills.map((skill, i) => (

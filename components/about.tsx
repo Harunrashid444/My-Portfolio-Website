@@ -10,8 +10,6 @@ const stats = [
 const experience = [
   { period: '2026 — Now', role: 'Technical Lead', company: 'TerraScope' },
   { period: 'Jun — Sep 2026', role: 'Full Stack Developer', company: 'GrowwStaff (Contract)' },
-  { period: '2025 — 2027', role: 'MCA', company: 'GL Bajaj College of Technology and Management, AKTU' },
-  { period: '2024', role: 'BCA', company: 'P.K. Roy Memorial College, Binod Bihari Mahato Koylanchal University' },
 ]
 
 export function About() {
