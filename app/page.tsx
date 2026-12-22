@@ -7,6 +7,7 @@ import { Skills } from '@/components/skills'
 import { Certifications } from '@/components/certifications'
 import { Projects } from '@/components/projects'
 import { Research } from '@/components/research'
+import { Resume } from '@/components/resume'
 import { Contact } from '@/components/contact'
 import { SiteFooter } from '@/components/site-footer'
 
@@ -19,10 +20,11 @@ export default function Page() {
         <StackMarquee />
         <About />
         <Education />
-        <Certifications />
         <Projects />
         <Skills />
+        <Certifications />
         <Research />
+        <Resume />
         <Contact />
       </main>
       <SiteFooter />
