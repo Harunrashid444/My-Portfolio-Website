@@ -14,6 +14,15 @@ const projects = [
     href: 'https://terrascope-lyart.vercel.app/',
   },
   {
+    title: 'Gold Price Analysis & Prediction',
+    year: 'Forecasting dashboard',
+    description:
+      'A 9-screen React 19 + TypeScript dashboard visualising 40 years of gold-price data across two markets, with JWT-protected routes, a persisted dataset switcher and 7 custom charts including correlograms and forecast confidence bands. A typed, abort-aware API layer removes duplicate fetch logic and stale-response races.',
+    tags: ['React 19', 'TypeScript', 'Vite', 'Recharts'],
+    image: '/projects/gold-price.png',
+    href: 'https://mygoldprice-wisp-dd7a12.netlify.app/',
+  },
+  {
     title: 'AI Nutrition',
     year: 'IBM SkillsBuild',
     description:
@@ -21,15 +30,6 @@ const projects = [
     tags: ['Generative AI', 'Prompt Engineering', 'IBM Bob'],
     image: '/projects/ai-nutrition.png',
     href: 'https://github.com/Harunrashid444/AI-Nutrition-Agent',
-  },
-  {
-    title: 'Gold Price Analysis & Prediction',
-    year: 'Forecasting dashboard',
-    description:
-      'A 9-screen React 19 + TypeScript dashboard visualising 40 years of gold-price data across two markets, with JWT-protected routes, a persisted dataset switcher and 7 custom charts including correlograms and forecast confidence bands. A typed, abort-aware API layer removes duplicate fetch logic and stale-response races.',
-    tags: ['React 19', 'TypeScript', 'Vite', 'Recharts'],
-    image: '',
-    href: 'https://mygoldprice-wisp-dd7a12.netlify.app/',
   },
   {
     title: 'Personal Portfolio',
