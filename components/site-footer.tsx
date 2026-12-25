@@ -1,10 +1,10 @@
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border">
-      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-6 py-8 text-sm text-muted-foreground md:flex-row md:items-center">
-        <p>{`© ${new Date().getFullYear()} Harun Rashid Ansari. Built with care.`}</p>
-        <a href="#top" className="transition-colors hover:text-foreground">
-          Back to top ↑
+    <footer className="bg-primary text-primary-foreground/60">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 border-t border-primary-foreground/15 px-6 py-6 text-sm">
+        <p>{`© ${new Date().getFullYear()} Harun Rashid Ansari`}</p>
+        <a href="#top" className="transition-colors hover:text-primary-foreground">
+          Back to top
         </a>
       </div>
     </footer>
