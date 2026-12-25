@@ -36,8 +36,8 @@ const projects: Project[] = [
     title: 'AI Nutrition Agent',
     context: 'IBM SkillsBuild hackathon',
     description:
-      'A multi-agent assistant: an intent detector routes each message to a food log, meal plan, nutrition Q&A or health advisory agent. Answers draw on USDA, WHO, NIH and IFCT data through RAG over Milvus, and meals can be logged by text, photo or voice.',
-    stack: ['Python', 'FastAPI', 'React', 'Milvus', 'IBM watsonx.ai', 'Docker Compose'],
+      'A multi-agent assistant: an intent detector routes each message to a food log, meal plan, nutrition Q&A or health advisory agent. Answers draw on USDA, WHO, NIH and IFCT data through RAG, and meals can be logged by text, photo or voice.',
+    stack: ['Python', 'FastAPI', 'React', 'IBM watsonx.ai', 'Docker Compose'],
     href: 'https://github.com/Harunrashid444/AI-Nutrition-Agent',
     linkLabel: 'Code on GitHub',
   },
@@ -59,7 +59,7 @@ function AgentDiagram() {
   return (
     <div
       role="img"
-      aria-label="Diagram: an intent detector routes messages to four agents, which share a Milvus knowledge base"
+      aria-label="Diagram: an intent detector routes messages to four agents, which share one knowledge base"
       className="flex w-full flex-col justify-center gap-4 bg-muted px-5 py-8 text-sm sm:aspect-[16/10] sm:gap-5 sm:p-10"
     >
       <div className="mx-auto rounded-md bg-primary px-4 py-2.5 font-medium text-primary-foreground">
@@ -75,7 +75,7 @@ function AgentDiagram() {
       </div>
       <div aria-hidden="true" className="mx-auto h-5 w-px bg-foreground/30" />
       <div className="mx-auto rounded-md border border-accent/40 bg-accent/10 px-4 py-2.5 text-center text-accent">
-        RAG over USDA, WHO, NIH, IFCT data in Milvus
+        RAG over USDA, WHO, NIH and IFCT data
       </div>
     </div>
   )
