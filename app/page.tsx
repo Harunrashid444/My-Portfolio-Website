@@ -1,7 +1,6 @@
 import { SiteHeader } from '@/components/site-header'
 import { Hero } from '@/components/hero'
-import { StackMarquee } from '@/components/stack-marquee'
-import { About } from '@/components/about'
+import { Experience } from '@/components/experience'
 import { Education } from '@/components/education'
 import { Skills } from '@/components/skills'
 import { Certifications } from '@/components/certifications'
@@ -17,8 +16,7 @@ export default function Page() {
       <SiteHeader />
       <main>
         <Hero />
-        <StackMarquee />
-        <About />
+        <Experience />
         <Education />
         <Projects />
         <Skills />
