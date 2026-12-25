@@ -8,7 +8,7 @@ const skills = [
   { group: 'Frontend', items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'Recharts', 'MapLibre GL JS'] },
   { group: 'Data and ML', items: ['pandas', 'NumPy', 'SciPy', 'scikit-learn', 'statsmodels', 'time-series forecasting'] },
   { group: 'Databases', items: ['PostgreSQL', 'PostGIS', 'MongoDB', 'SQLite'] },
-  { group: 'AI', items: ['LLMs', 'RAG', 'multi-agent workflows', 'Milvus', 'IBM watsonx.ai', 'prompt engineering'] },
+  { group: 'AI', items: ['LLMs', 'RAG', 'multi-agent workflows', 'IBM watsonx.ai', 'prompt engineering'] },
   { group: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Docker Compose', 'Vercel', 'Netlify', 'Linux'] },
 ]
 
