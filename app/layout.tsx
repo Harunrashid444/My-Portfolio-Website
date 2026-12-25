@@ -1,19 +1,17 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Geist, Geist_Mono, Instrument_Serif } from 'next/font/google'
+import { Geist, Schibsted_Grotesk } from 'next/font/google'
 import './globals.css'
 
 const geistSans = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
-const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
-const instrumentSerif = Instrument_Serif({
+const schibsted = Schibsted_Grotesk({
   subsets: ['latin'],
-  weight: '400',
-  style: ['normal', 'italic'],
-  variable: '--font-instrument-serif',
+  weight: ['600', '700', '800'],
+  variable: '--font-schibsted',
 })
 
 export const metadata: Metadata = {
-  title: 'Harun Rashid Ansari — Full-Stack Developer',
+  title: 'Harun Rashid Ansari, full-stack developer',
   description:
     'Portfolio of Harun Rashid Ansari, an MCA student and full-stack developer working with React, Python & FastAPI, and Technical Lead on TerraScope.',
   icons: {
@@ -39,7 +37,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable}`}
+      className={`${geistSans.variable} ${schibsted.variable}`}
     >
       <body className="antialiased">
         {children}
