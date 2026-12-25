@@ -1,13 +1,10 @@
-import { ArrowUpRight } from 'lucide-react'
-import { Reveal } from '@/components/reveal'
-import { SectionHeading } from '@/components/section-heading'
 import { CopyEmail } from '@/components/copy-email'
 
-const socials = [
-  { label: 'GitHub', href: 'https://github.com/Harunrashid444' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/harunrashiid' },
-  { label: '+91 62051 23161', href: 'tel:+916205123161' },
-  { label: 'Greater Noida, IN', href: 'https://maps.google.com/?q=NRI+City+Greater+Noida' },
+const links = [
+  { label: 'GitHub', value: 'Harunrashid444', href: 'https://github.com/Harunrashid444' },
+  { label: 'LinkedIn', value: 'harunrashiid', href: 'https://linkedin.com/in/harunrashiid' },
+  { label: 'Phone', value: '+91 62051 23161', href: 'tel:+916205123161' },
+  { label: 'Location', value: 'Greater Noida, India', href: null },
 ]
 
 export function Contact() {
@@ -15,39 +12,42 @@ export function Contact() {
     <section
       aria-labelledby="contact-title"
       id="contact"
-      className="mx-auto max-w-6xl scroll-mt-28 sm:scroll-mt-20 px-6 py-24"
+      className="scroll-mt-28 bg-primary text-primary-foreground sm:scroll-mt-20"
     >
-      <SectionHeading index="08" title="Contact" id="contact-title" />
-
-      <Reveal>
-        <p className="max-w-2xl text-balance font-serif text-4xl leading-tight tracking-tight md:text-5xl">
-          {"Have a project in mind, or just want to say hi? I'd love to hear from you."}
+      <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
+        <h2 id="contact-title" className="font-display text-4xl font-extrabold tracking-tight md:text-6xl">
+          Contact
+        </h2>
+        <p className="mt-4 max-w-xl text-lg leading-relaxed text-primary-foreground/70">
+          Open to full-stack, backend and data roles, remote or on-site. Email is the quickest way
+          to reach me.
         </p>
-      </Reveal>
 
-      <Reveal delay={120} className="mt-10">
-        <CopyEmail email="harunrashidwork@gmail.com" />
-      </Reveal>
+        <div className="mt-8">
+          <CopyEmail email="harunrashidwork@gmail.com" />
+        </div>
 
-      <Reveal delay={220} className="mt-14">
-        <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border bg-border md:grid-cols-4">
-          {socials.map((social) => (
-            <li key={social.label} className="bg-card">
-              <a
-                href={social.href}
-                {...(social.href.startsWith('http') && {
-                  target: '_blank',
-                  rel: 'noopener noreferrer',
-                })}
-                className="group flex items-center justify-between px-5 py-5 text-sm transition-colors hover:bg-muted"
-              >
-                {social.label}
-                <ArrowUpRight className="size-4 text-muted-foreground transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent" />
-              </a>
-            </li>
+        <dl className="mt-14 grid gap-6 border-t border-primary-foreground/15 pt-8 sm:grid-cols-2 lg:grid-cols-4">
+          {links.map((link) => (
+            <div key={link.label}>
+              <dt className="text-sm text-primary-foreground/60">{link.label}</dt>
+              <dd className="mt-1">
+                {link.href ? (
+                  <a
+                    href={link.href}
+                    {...(link.href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
+                    className="underline decoration-primary-foreground/30 underline-offset-4 transition-colors hover:decoration-primary-foreground"
+                  >
+                    {link.value}
+                  </a>
+                ) : (
+                  link.value
+                )}
+              </dd>
+            </div>
           ))}
-        </ul>
-      </Reveal>
+        </dl>
+      </div>
     </section>
   )
 }
