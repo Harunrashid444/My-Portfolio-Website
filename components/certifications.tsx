@@ -1,4 +1,3 @@
-import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
 import { CertificateCard, type Certificate } from '@/components/certificate-card'
 import awsGenaiDeveloperPractice from '@/public/certificates/aws-genai-developer-practice.jpg'
@@ -67,7 +66,7 @@ const certifications: Certificate[] = [
     image: voisBasicsOfLinux,
   },
   {
-    title: 'EF SET English Certificate — C2 Proficient',
+    title: 'EF SET English Certificate, C2 Proficient',
     issuer: 'EF Education First',
     date: 'Jun 2026',
     image: efSetEnglish,
@@ -79,16 +78,18 @@ export function Certifications() {
     <section
       aria-labelledby="certifications-title"
       id="certifications"
-      className="mx-auto max-w-6xl scroll-mt-28 sm:scroll-mt-20 px-6 py-24"
+      className="mx-auto max-w-6xl scroll-mt-28 border-t border-border px-6 py-20 sm:scroll-mt-20"
     >
-      <SectionHeading index="05" title="Certifications" id="certifications-title" />
+      <SectionHeading
+        title="Certifications"
+        id="certifications-title"
+        intro="Select a certificate to see it full size."
+      />
 
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {certifications.map((cert, i) => (
-          <li key={cert.title}>
-            <Reveal delay={(i % 3) * 80} className="h-full">
-              <CertificateCard cert={cert} />
-            </Reveal>
+      <ul className="grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2">
+        {certifications.map((cert) => (
+          <li key={cert.title} className="bg-card">
+            <CertificateCard cert={cert} />
           </li>
         ))}
       </ul>
