@@ -2,7 +2,7 @@
 
 import { useRef, useState } from 'react'
 import Image, { type StaticImageData } from 'next/image'
-import { Expand, X } from 'lucide-react'
+import { X } from 'lucide-react'
 
 export type Certificate = {
   title: string
@@ -26,13 +26,13 @@ export function CertificateCard({ cert }: { cert: Certificate }) {
   }
 
   return (
-    <div className="group relative flex h-full flex-col rounded-2xl border border-border bg-card p-6 transition-colors hover:border-accent/50 has-[button:focus-visible]:border-accent">
-      <p className="text-pretty font-serif text-xl leading-snug tracking-tight">
+    <div className="group relative flex h-full flex-col p-6 transition-colors hover:bg-muted has-[button:focus-visible]:bg-muted">
+      <p className="text-pretty font-medium leading-snug">
         {cert.image ? (
           <button
             type="button"
             onClick={show}
-            className="text-left outline-none after:absolute after:inset-0 after:rounded-2xl"
+            className="text-left outline-none after:absolute after:inset-0"
             aria-label={`View certificate: ${cert.title}`}
           >
             {cert.title}
@@ -41,8 +41,8 @@ export function CertificateCard({ cert }: { cert: Certificate }) {
           cert.title
         )}
       </p>
-      <p className="mt-3 text-sm text-muted-foreground">{cert.issuer}</p>
-      <div className="mt-auto flex items-center justify-between gap-3 pt-5 font-mono text-xs text-muted-foreground">
+      <p className="mt-2 text-sm text-muted-foreground">{cert.issuer}</p>
+      <div className="mt-auto flex items-center justify-between gap-3 pt-4 text-sm text-muted-foreground">
         <span>{cert.date}</span>
         <span className="flex items-center gap-4">
           {cert.href && (
@@ -52,14 +52,11 @@ export function CertificateCard({ cert }: { cert: Certificate }) {
               rel="noopener noreferrer"
               className="relative z-10 text-accent underline-offset-4 hover:underline"
             >
-              Verify ↗
+              Verify
             </a>
           )}
           {cert.image && (
-            <span className="flex items-center gap-1.5 transition-colors group-hover:text-accent">
-              <Expand aria-hidden="true" className="size-3.5" />
-              View
-            </span>
+            <span className="text-accent">View</span>
           )}
         </span>
       </div>
