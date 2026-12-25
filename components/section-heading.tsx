@@ -1,13 +1,10 @@
-import { Reveal } from '@/components/reveal'
-
-export function SectionHeading({ index, title, id }: { index: string; title: string; id: string }) {
+export function SectionHeading({ title, id, intro }: { title: string; id: string; intro?: string }) {
   return (
-    <Reveal className="mb-12 flex items-baseline gap-4">
-      <span className="font-mono text-xs text-accent">{index}</span>
-      <h2 id={id} className="font-serif text-4xl tracking-tight md:text-5xl">
+    <div className="mb-10 max-w-2xl">
+      <h2 id={id} className="font-display text-3xl font-bold tracking-tight md:text-4xl">
         {title}
       </h2>
-      <span aria-hidden="true" className="h-px flex-1 translate-y-[-0.4rem] bg-border" />
-    </Reveal>
+      {intro && <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{intro}</p>}
+    </div>
   )
 }
