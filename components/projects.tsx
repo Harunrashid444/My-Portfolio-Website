@@ -16,18 +16,18 @@ const projects: Project[] = [
     title: 'TerraScope',
     context: 'Technical lead, three-person team · ongoing',
     description:
-      'Real estate investment analytics for Texas property markets. A FastAPI service on PostgreSQL and PostGIS serves 487,000+ parcels built from TCAD, Zillow ZHVI, permit and auction records through 40+ endpoints, with weekly email alerts across 146 ZIP codes and a MapLibre map in Next.js.',
-    stack: ['FastAPI', 'PostgreSQL', 'PostGIS', 'Next.js', 'MapLibre GL'],
+      'Real estate investment analytics for Texas property markets. A FastAPI service on PostgreSQL serves 487,000+ parcels built from TCAD, Zillow ZHVI, permit and auction records through 40+ endpoints, with weekly email alerts across 146 ZIP codes and a MapLibre map in Next.js.',
+    stack: ['FastAPI', 'PostgreSQL', 'Next.js', 'MapLibre GL'],
     image: '/projects/terrascope.png',
     href: 'https://terrascope-lyart.vercel.app/',
     linkLabel: 'Live site',
   },
   {
     title: 'Gold Price Analysis & Prediction',
-    context: 'Time-series forecasting, MCA project',
+    context: 'Forecasting, MCA project',
     description:
       'Forty years of gold prices across two markets. A Python pipeline tests stationarity, fits multiple regression and SARIMA on the same test window (R² 0.92 against −0.00), and forecasts twelve months ahead. Results reach a 9-screen React 19 dashboard through a 14-endpoint Express API with JWT auth.',
-    stack: ['Python', 'statsmodels', 'Express', 'MongoDB', 'React 19', 'TypeScript'],
+    stack: ['Python', 'Express', 'MongoDB', 'React 19'],
     image: '/projects/gold-price.png',
     href: 'https://mygoldprice-wisp-dd7a12.netlify.app/',
     linkLabel: 'Live site',
@@ -46,7 +46,7 @@ const projects: Project[] = [
     context: 'Personal site',
     description:
       'The site you are reading, built with Next.js and Tailwind CSS and deployed on Vercel.',
-    stack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    stack: ['Next.js', 'Tailwind CSS'],
     image: '/projects/portfolio.png',
     href: 'https://github.com/Harunrashid444/My-Portfolio-Website',
     linkLabel: 'Code on GitHub',

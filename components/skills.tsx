@@ -3,11 +3,11 @@ import { SectionHeading } from '@/components/section-heading'
 // Skills still being learned, hidden until ready to show:
 // Backend: JWT auth, Alembic · Databases: Redis · Tools: Postman
 const skills = [
-  { group: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'SQL', 'Java', 'C'] },
-  { group: 'Backend', items: ['FastAPI', 'Pydantic', 'Node.js', 'Express', 'SQLAlchemy', 'REST API design'] },
-  { group: 'Frontend', items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'Recharts', 'MapLibre GL JS'] },
-  { group: 'Data and ML', items: ['pandas', 'NumPy', 'SciPy', 'scikit-learn', 'statsmodels', 'time-series forecasting'] },
-  { group: 'Databases', items: ['PostgreSQL', 'PostGIS', 'MongoDB', 'SQLite'] },
+  { group: 'Languages', items: ['Python', 'JavaScript', 'SQL', 'Java', 'C'] },
+  { group: 'Backend', items: ['FastAPI', 'Node.js', 'Express', 'REST API design'] },
+  { group: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'MapLibre GL JS'] },
+  { group: 'Data and ML', items: ['pandas', 'NumPy', 'SciPy'] },
+  { group: 'Databases', items: ['PostgreSQL', 'MongoDB', 'SQLite'] },
   { group: 'AI', items: ['LLMs', 'RAG', 'multi-agent workflows', 'IBM watsonx.ai', 'prompt engineering'] },
   { group: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Docker Compose', 'Vercel', 'Netlify', 'Linux'] },
 ]

@@ -6,7 +6,7 @@ const roles = [
     role: 'Technical lead',
     org: 'TerraScope',
     detail:
-      'Lead a three-person team building a real estate investment analytics platform, a startup project under a Texas university professor. I built the pipeline that merges TCAD, Zillow ZHVI, building permit and county auction data into 487,000+ parcels, and the 40+ FastAPI endpoints that serve it from PostgreSQL and PostGIS.',
+      'Lead a three-person team building a real estate investment analytics platform, a startup project under a Texas university professor. I built the pipeline that merges TCAD, Zillow ZHVI, building permit and county auction data into 487,000+ parcels, and the 40+ FastAPI endpoints that serve it from PostgreSQL.',
   },
   {
     period: 'Oct to Dec 2026',
