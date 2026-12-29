@@ -86,7 +86,7 @@ export function Projects() {
     <section
       aria-labelledby="projects-title"
       id="projects"
-      className="mx-auto max-w-6xl scroll-mt-28 border-t border-border px-6 py-20 sm:scroll-mt-20"
+      className="mx-auto max-w-6xl scroll-mt-28 rule-top px-6 py-20 sm:scroll-mt-20"
     >
       <SectionHeading title="Projects" id="projects-title" />
 
