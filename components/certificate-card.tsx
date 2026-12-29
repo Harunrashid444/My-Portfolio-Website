@@ -32,7 +32,7 @@ export function CertificateCard({ cert }: { cert: Certificate }) {
           <button
             type="button"
             onClick={show}
-            className="text-left outline-none after:absolute after:inset-0"
+            className="text-left outline-none after:absolute after:inset-0 after:rounded-xl focus-visible:after:outline-2 focus-visible:after:-outline-offset-4 focus-visible:after:outline-ring"
             aria-label={`View certificate: ${cert.title}`}
           >
             {cert.title}
@@ -69,13 +69,13 @@ export function CertificateCard({ cert }: { cert: Certificate }) {
             if (e.target === e.currentTarget) close()
           }}
           aria-label={cert.title}
-          className="m-auto overflow-visible bg-transparent p-0 backdrop:bg-black/75 backdrop:backdrop-blur-sm"
+          className="m-auto overflow-visible bg-transparent p-0 backdrop:bg-primary/75 backdrop:backdrop-blur-sm"
         >
           <button
             type="button"
             onClick={close}
             aria-label="Close certificate"
-            className="absolute right-3 top-3 z-10 flex size-10 items-center justify-center rounded-full bg-card/90 text-foreground shadow-md backdrop-blur transition-transform hover:scale-105"
+            className="absolute right-3 top-3 z-10 flex size-10 items-center justify-center rounded-full bg-card/90 text-foreground shadow-md shadow-primary/20 backdrop-blur transition-transform hover:scale-105"
           >
             <X className="size-5" />
           </button>
@@ -84,7 +84,7 @@ export function CertificateCard({ cert }: { cert: Certificate }) {
               src={cert.image}
               alt={`Certificate: ${cert.title}, issued to Harun Rashid Ansari by ${cert.issuer}`}
               sizes="(min-width: 1200px) 1100px, 92vw"
-              className="block h-auto max-h-[88vh] w-auto max-w-[92vw] rounded-xl shadow-2xl"
+              className="block h-auto max-h-[88svh] w-auto max-w-[92vw] rounded-xl shadow-2xl shadow-primary/40"
             />
           )}
         </dialog>
