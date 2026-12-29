@@ -54,7 +54,7 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border outline-ring;
   }
   html {
     scroll-behavior: smooth;
@@ -65,8 +65,24 @@
   body {
     @apply bg-background text-foreground font-sans;
   }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
   ::selection {
     background: rgb(18 64 224 / 0.18);
+  }
+}
+
+/* Section divider that lines up with the text inside a px-6 container. */
+@utility rule-top {
+  position: relative;
+  &::before {
+    content: '';
+    position: absolute;
+    inset-inline: --spacing(6);
+    top: 0;
+    border-top: 1px solid var(--rule, var(--border));
   }
 }
 
