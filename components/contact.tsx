@@ -12,7 +12,7 @@ export function Contact() {
     <section
       aria-labelledby="contact-title"
       id="contact"
-      className="scroll-mt-28 bg-primary text-primary-foreground sm:scroll-mt-20"
+      className="scroll-mt-28 bg-primary text-primary-foreground [--ring:var(--primary-foreground)] sm:scroll-mt-20"
     >
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
         <h2 id="contact-title" className="font-display text-4xl font-extrabold tracking-tight md:text-6xl">
